@@ -1,1 +1,3 @@
-commandes git du projet
+#commandes git du projet
+
+liste des commandes git 
