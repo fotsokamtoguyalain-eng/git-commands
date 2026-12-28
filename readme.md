@@ -11,3 +11,6 @@ permets  d'ajouter un fichier ou des modifications dans le stagging
 permet d'enregistrer une modfication en local 
 ## git push 
 permet de pousser les modfications en ligne
+## git status 
+permet de verifier le statuts du repertoire 
+permet de lister les modifications a traiter
