@@ -14,3 +14,5 @@ permet de pousser les modfications en ligne
 ## git status 
 permet de verifier le statuts du repertoire 
 permet de lister les modifications a traiter
+## git log
+permet de lister les modifications en local 
