@@ -6,9 +6,11 @@ liste des commandes git
 permet d'initialiser un repertoire 
 
 ## git add
-permets  d'ajouter un fichier ou des modifications dans le stagging 
+permet  d'ajouter un fichier ou des modifications dans le stagging 
 ## git commit
 permet d'enregistrer une modfication en local 
+## git commit -am 
+permet  d'ajouter un fichier ou des modifications dans le stagging  et d'enregistrer une modifiction en locale 
 ## git push 
 permet de pousser les modfications en ligne
 ## git status 
@@ -16,3 +18,4 @@ permet de verifier le statuts du repertoire
 permet de lister les modifications a traiter
 ## git log
 permet de lister les modifications en local 
+##
