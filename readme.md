@@ -18,4 +18,5 @@ permet de verifier le statuts du repertoire
 permet de lister les modifications a traiter
 ## git log
 permet de lister les modifications en local 
-##
+## git log --online 
+Elle affiche l'historique de vos commits de manière condensée, avec une seule ligne par commit
