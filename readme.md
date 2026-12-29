@@ -22,7 +22,7 @@ permet de lister les modifications en local
 Elle affiche l'historique de vos commits de manière condensée, avec une seule ligne par commit
 git checkout nom-de-la-branche
 Pour passer d'une branche à une autre
-
+## git checkout / git switch 
 git checkout -b nouvelle-branche
 Créer et basculer immédiatement sur une nouvelle branche
 
