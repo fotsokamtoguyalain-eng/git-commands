@@ -27,4 +27,4 @@ git checkout -b nouvelle-branche
 Créer et basculer immédiatement sur une nouvelle branche
 
 git checkout
-creer une nouvelle branche Ancienne commande (checkout) Nouvelle commande recommandée Rôle git checkout ma-branche git switch ma-branche Changer de branche git checkout -b ma-branche git switch -c ma-branche Créer + changer de branche git checkout -- fichier.txt git restore fichier.txt Annuler les modifs d'un fichier
+-creer une nouvelle branche Ancienne commande (checkout) Nouvelle commande recommandée Rôle git checkout ma-branche git switch ma-branche Changer de branche git checkout -b ma-branche git switch -c ma-branche Créer + changer de branche git checkout -- fichier.txt git restore fichier.txt Annuler les modifs d'un fichier
